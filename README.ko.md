@@ -4,6 +4,17 @@
 
 코딩 도우미에서 쓰는 UI/UX 디자인 스킬입니다. 참고할 디자인과 스타일을 고르면 요구사항에 맞춰 HTML + Tailwind 프로토타입을 만듭니다. 완성된 파일은 브라우저에서 열어 볼 수 있습니다.
 
+[Cat의 Flutter 동영상 강좌](https://ducafecat.com/)
+
+[Flutter 패키지](https://flutter.ducafecat.com/)
+
+## Skills
+
+| 스킬 | 용도 |
+| --- | --- |
+| design-ui-ux | UI 프로토타입 제작 |
+| design-styles | 디자인 주석과 스타일·컴포넌트 문서 작성 |
+
 ## 설치
 
 프로젝트 폴더에서 실행하세요.
@@ -84,6 +95,24 @@ design/index.html의 화면들을 나란히 배치하여 design/平铺.html에 �
 저장 위치: `design/compare.html`
 
 ![네 가지 디자인 시안](images/1795619938511.png)
+
+### 6. 스타일 문서 만들기
+
+다음과 같이 입력합니다.
+
+```text
+/design-styles
+```
+
+생성되는 파일:
+
+| 파일 | 내용 |
+| --- | --- |
+| `design/screen.html` | 모든 화면을 나란히 배치한 주석 포함 디자인 |
+| `docs/样式规范.html` | 색상, 글꼴, 모서리 반경, 간격, 테두리 등 |
+| `docs/组件说明.html` | 버튼, 텍스트, 입력 필드, 폼, 카드 등 |
+
+![주석이 있는 디자인](images/1795870487724.png)
 
 ## 환경 요구사항
 

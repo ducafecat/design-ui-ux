@@ -4,6 +4,17 @@
 
 Ein UI/UX-Skill für Coding-Assistenten: Wähle eine Designvorlage und einen Stil. Daraus entsteht ein HTML + Tailwind-Prototyp, den du direkt im Browser öffnen kannst.
 
+[Flutter-Videokurse von Cat](https://ducafecat.com/)
+
+[Flutter-Pakete](https://flutter.ducafecat.com/)
+
+## Skills
+
+| Skill | Funktion |
+| --- | --- |
+| design-ui-ux | UI-Prototypen erstellen |
+| design-styles | Entwürfe annotieren und Stile sowie Komponenten dokumentieren |
+
 ## Installation
 
 Führe diesen Befehl im Projektordner aus:
@@ -84,6 +95,24 @@ Erstelle je eine Startseite für die Optionen 1, 2, 3 und 4 und speichere sie in
 Ergebnisdatei: `design/compare.html`
 
 ![Vier Designvarianten](images/1795619938511.png)
+
+### 6. Stildokumentation erstellen
+
+Gib Folgendes ein:
+
+```text
+/design-styles
+```
+
+Ausgabedateien:
+
+| Datei | Inhalt |
+| --- | --- |
+| `design/screen.html` | Alle Ansichten nebeneinander mit Anmerkungen |
+| `docs/样式规范.html` | Farben, Typografie, Eckenradien, Abstände und Rahmen |
+| `docs/组件说明.html` | Buttons, Text, Eingabefelder, Formulare und Karten |
+
+![Entwurf mit Anmerkungen](images/1795870487724.png)
 
 ## Voraussetzungen
 

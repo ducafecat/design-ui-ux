@@ -4,6 +4,17 @@
 
 Una skill de diseño UI/UX para asistentes de programación. Elige una referencia y un estilo para convertir tus requisitos en un prototipo HTML + Tailwind que puedes abrir en el navegador.
 
+[Tutoriales de Flutter de Cat](https://ducafecat.com/)
+
+[Paquetes de Flutter](https://flutter.ducafecat.com/)
+
+## Skills
+
+| Skill | Descripción |
+| --- | --- |
+| design-ui-ux | Crear prototipos de interfaz |
+| design-styles | Anotar diseños y documentar estilos y componentes |
+
 ## Instalación
 
 Ejecuta este comando desde la carpeta del proyecto:
@@ -84,6 +95,24 @@ Crea una página de inicio para cada opción 1, 2, 3 y 4, y guárdalas en design
 Archivo resultante: `design/compare.html`
 
 ![Cuatro propuestas de diseño](images/1795619938511.png)
+
+### 6. Genera la documentación de estilos
+
+Escribe:
+
+```text
+/design-styles
+```
+
+Archivos generados:
+
+| Archivo | Contenido |
+| --- | --- |
+| `design/screen.html` | Todas las pantallas juntas, con anotaciones |
+| `docs/样式规范.html` | Colores, tipografía, radios de esquina, espaciado y bordes |
+| `docs/组件说明.html` | Botones, texto, campos de entrada, formularios y tarjetas |
+
+![Diseño con anotaciones](images/1795870487724.png)
 
 ## Requisitos
 

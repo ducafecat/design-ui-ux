@@ -4,6 +4,17 @@ English | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-TW.md) | [�
 
 A UI/UX design skill for coding agents. Pick a reference, settle on a style, and turn your requirements into an HTML + Tailwind prototype you can open in a browser.
 
+[Cat’s Flutter video tutorials](https://ducafecat.com/)
+
+[Flutter packages](https://flutter.ducafecat.com/)
+
+## Skills
+
+| Skill | What it does |
+| --- | --- |
+| design-ui-ux | Create UI prototypes |
+| design-styles | Annotate designs and document styles and components |
+
 ## Installation
 
 Run this from your project folder:
@@ -84,6 +95,24 @@ Create one homepage design for each of options 1, 2, 3, and 4, and save them to 
 Open `design/compare.html` to compare the options:
 
 ![Four homepage design variations](images/1795619938511.png)
+
+### 6. Generate style documentation
+
+Run:
+
+```text
+/design-styles
+```
+
+Output files:
+
+| File | Contents |
+| --- | --- |
+| `design/screen.html` | All screens arranged together, with annotations |
+| `docs/样式规范.html` | Colors, typography, corner radii, spacing, and borders |
+| `docs/组件说明.html` | Buttons, text, inputs, forms, and cards |
+
+![Annotated design](images/1795870487724.png)
 
 ## Requirements
 

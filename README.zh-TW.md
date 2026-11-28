@@ -8,6 +8,13 @@
 
 [Flutter 套件站](https://flutter.ducafecat.com/)
 
+## Skills
+
+| 技能名稱 | 說明 |
+| --- | --- |
+| design-ui-ux | 繪製設計稿 |
+| design-styles | 設計稿標註、樣式與元件文件 |
+
 ## 安裝
 
 在專案目錄中執行：
@@ -88,6 +95,24 @@ B2
 開啟 `design/compare.html` 比較各個方案：
 
 ![四種首頁設計方案](images/1795619938511.png)
+
+### 6. 產生樣式說明
+
+輸入：
+
+```text
+/design-styles
+```
+
+輸出檔案：
+
+| 檔案 | 說明 |
+| --- | --- |
+| `design/screen.html` | 附標註的平鋪設計稿 |
+| `docs/样式规范.html` | 顏色、字型、圓角、間距、邊框等 |
+| `docs/组件说明.html` | 按鈕、文字、輸入框、表單、卡片等 |
+
+![設計標註](images/1795870487724.png)
 
 ## 環境需求
 
