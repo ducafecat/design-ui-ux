@@ -1,6 +1,6 @@
 # Design UI UX — AI Agent Skill for HTML + Tailwind Prototypes
 
-[English](README.md) | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-TW.md) | 日本語 | [한국어](README.ko.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md)
+[English](README.en.md) | [简体中文](README.md) | [繁體中文](README.zh-TW.md) | 日本語 | [한국어](README.ko.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md)
 
 コーディング支援ツール向けの UI/UX デザインスキルです。参考例とスタイルを選び、要件を HTML + Tailwind のプロトタイプにまとめます。完成したファイルはブラウザーで開いて確認できます。
 

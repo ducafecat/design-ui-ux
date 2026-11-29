@@ -1,6 +1,6 @@
 # Design UI UX — AI Agent Skill for HTML + Tailwind Prototypes
 
-English | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-TW.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md)
+English | [简体中文](README.md) | [繁體中文](README.zh-TW.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md)
 
 A UI/UX design skill for coding agents. Pick a reference, settle on a style, and turn your requirements into an HTML + Tailwind prototype you can open in a browser.
 

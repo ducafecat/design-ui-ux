@@ -1,6 +1,6 @@
 # Design UI UX — AI Agent Skill for HTML + Tailwind Prototypes
 
-[English](README.md) | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-TW.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Español](README.es.md) | [Français](README.fr.md) | Deutsch
+[English](README.en.md) | [简体中文](README.md) | [繁體中文](README.zh-TW.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Español](README.es.md) | [Français](README.fr.md) | Deutsch
 
 Ein UI/UX-Skill für Coding-Assistenten: Wähle eine Designvorlage und einen Stil. Daraus entsteht ein HTML + Tailwind-Prototyp, den du direkt im Browser öffnen kannst.
 

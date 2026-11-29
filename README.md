@@ -1,128 +1,128 @@
 # Design UI UX — AI Agent Skill for HTML + Tailwind Prototypes
 
-English | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-TW.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md)
+[English](README.en.md) | 简体中文 | [繁體中文](README.zh-TW.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md)
 
-A UI/UX design skill for coding agents. Pick a reference, settle on a style, and turn your requirements into an HTML + Tailwind prototype you can open in a browser.
+一个给编程助手用的 UI/UX 设计技能。先看参考、选风格，再把需求做成 HTML + Tailwind 原型，打开浏览器就能查看。
 
-[Cat’s Flutter video tutorials](https://ducafecat.com/)
+[猫哥Flutter视频学习站](https://ducafecat.com/)
 
-[Flutter packages](https://flutter.ducafecat.com/)
+[Flutter插件站](https://flutter.ducafecat.com/)
 
 ## Skills
 
-| Skill | What it does |
-| --- | --- |
-| design-ui-ux | Create UI prototypes |
-| design-styles | Annotate designs and document styles and components |
+| skills 名称   | 说明                       |
+| ------------- | -------------------------- |
+| design-ui-ux  | 绘制设计稿                 |
+| design-styles | 设计稿标注、样式、组件文档 |
 
-## Installation
+## 安装
 
-Run this from your project folder:
+在项目目录中运行：
 
 ```bash
 npx skills add ducafecat/design-ui-ux
 ```
 
-## How to use
+## 使用流程
 
-### 1. Find design references
+### 1、查找设计参考
 
-Describe what you’re building, who will use it, and which screens you need. If you have a product requirements document (PRD), include its path:
+说清楚要做什么、给谁用、需要哪些页面。如果已有产品需求文档（PRD），可以直接附上路径：
 
 ```text
-/design-ui-ux Design a Xiaohongshu-style mobile UI
+/design-ui-ux 设计一个小红书风格的移动端界面
 
-Reference:
+参考
 docs/prd.md
 ```
 
-![Automatically search for design directions](images/1795618228981.png)
+![搜索到的设计参考](images/1795618228981.png)
 
-### 2. Choose a design direction
+### 2、选择设计方向
 
-Choose a reference you like. If nothing fits, ask for another set:
+挑一个喜欢的参考。都不合适就让它再找一批：
 
 ```text
-Show me another batch
+再换一批
 ```
 
-![Choose a design direction](images/1795618428611.png)
+![选择设计方向](images/1795618428611.png)
 
-### 3. Create the prototype
+### 3、生成设计稿
 
-<img src="images/1795618786169.png" alt="Reference selection prompt" style="zoom: 50%;" />
+<img src="images/1795618786169.png" alt="提示" style="zoom: 50%;" />
 
-Reply with the reference ID, such as:
+回复参考编号，比如：
 
 ```text
 B2
 ```
 
-Then choose a style:
+再从给出的风格中选一个：
 
-<img src="images/1795619134358.png" alt="Look and feel" style="zoom:50%;" />
+<img src="images/1795619134358.png" alt="设计感觉" style="zoom:50%;" />
 
-To choose the first option, reply:
+选第 1 项就回复：
 
 ```text
 1
 ```
 
-Once you confirm the style, the skill builds the prototype in `design/index.html`. Open the file in your browser to try it.
+确认风格后，技能会开始制作，设计稿保存在 `design/index.html`。用浏览器打开即可查看和操作。
 
-<img src="images/1795620741606.png" alt="Completed design" />
+<img src="images/1795620741606.png" alt="完成的设计稿"  />
 
-### 4. View the pages side by side
+### 4、平铺设计稿
 
-Ask for a page that shows all screens together:
+想把几个页面放在一起看，可以这样说：
 
 ```text
-Arrange the views from design/index.html side by side and save them to design/平铺.html
+将设计稿 design/index.html，平铺保存到 design/平铺.html
 ```
 
-Open `design/平铺.html` to see the screens together:
+打开 `design/平铺.html`，就能一起查看各个页面：
 
-![Design views laid out side by side](images/1795620965224.png)
+![设计稿平铺](images/1795620965224.png)
 
-### 5. Compare designs
+### 5、对比多个方案
 
-Still deciding? Ask for a homepage in each style:
+拿不准风格，就各做一版首页再比较：
 
 ```text
-Create one homepage design for each of options 1, 2, 3, and 4, and save them to design/compare.html
+1 2 3 4 各出一个首页设计，保存到 design/compare.html
 ```
 
-Open `design/compare.html` to compare the options:
+打开 `design/compare.html` 比较各个方案：
 
-![Four homepage design variations](images/1795619938511.png)
+![四种首页设计方案](images/1795619938511.png)
 
-### 6. Generate style documentation
+### 6、生成样式说明
 
-Run:
+提示词
 
-```text
+```
 /design-styles
 ```
 
-Output files:
+输出文件
 
-| File | Contents |
-| --- | --- |
-| `design/screen.html` | All screens arranged together, with annotations |
-| `docs/样式规范.html` | Colors, typography, corner radii, spacing, and borders |
-| `docs/组件说明.html` | Buttons, text, inputs, forms, and cards |
+| 文件               | 说明                               |
+| ------------------ | ---------------------------------- |
+| design/screen.html | 带标注的平铺设计                   |
+| docs/样式规范.html | 颜色、字体、圆角、边距、边框等等   |
+| docs/组件说明.html | 按钮、文字、输入框、表单、卡片等等 |
 
-![Annotated design](images/1795870487724.png)
+![设计标注](images/1795870487724.png)
 
-## Requirements
+## 环境要求
 
-- **Installation:** Node.js 22.20 or later, with npm / npx. You won’t need Node.js to view the finished HTML.
-- **Local search:** Python 3, with no extra packages. Without it, the skill can still follow the design guidelines, but can’t search the local data.
-- **Browser:** Screenshot capture and local HTML preview support. The default is Ego Lite; set up the `ego-browser` skill separately. Other browsers can be used as described in the skill instructions.
-- **Tailwind:** Compile the styles before delivery. The finished HTML should open without Node.js, a CDN, or a build step.
+- **安装：** Node.js 22.20 或更高版本，以及 npm / npx。查看成品 HTML 不需要 Node.js。
+- **本地检索：** Python 3，无需额外安装包。没有 Python 也能按设计规范制作页面，只是不能检索本地数据。
+- **浏览器：** 需要支持截图和本地 HTML 预览。默认使用 Ego Lite，先单独配置 `ego-browser` 技能；其他浏览器的用法见技能说明。
+- **Tailwind：** 制作时需要编译样式。交付前完成编译，成品 HTML 应能直接打开，无需 Node.js、CDN 或现场构建。
 
-## Feedback and license
+## 反馈与许可
 
-Found a bug? Open a [GitHub Issue](https://github.com/ducafecat/design-ui-ux/issues) with steps to reproduce it. For sensitive reports, follow [SECURITY.md](SECURITY.md). See [CONTRIBUTING.md](CONTRIBUTING.md) to contribute and [CHANGELOG.md](CHANGELOG.md) for changes.
+遇到问题，可以在 [GitHub Issues](https://github.com/ducafecat/design-ui-ux/issues) 中附上复现步骤。敏感问题按 [SECURITY.md](SECURITY.md) 私下报告。参与改进请看 [CONTRIBUTING.md](CONTRIBUTING.md)，更新记录见 [CHANGELOG.md](CHANGELOG.md)。
 
-This project is licensed under the [MIT License](LICENSE). Third-party code, data, fonts, images, and other assets remain subject to their respective licenses. See [NOTICE.md](NOTICE.md) for upstream attribution and source records.
+本项目采用 [MIT 许可证](LICENSE)。第三方代码、数据、字体、图片及其他素材仍遵循各自的许可条款。上游署名与来源记录见 [NOTICE.md](NOTICE.md)。

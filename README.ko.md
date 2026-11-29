@@ -1,6 +1,6 @@
 # Design UI UX — AI Agent Skill for HTML + Tailwind Prototypes
 
-[English](README.md) | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-TW.md) | [日本語](README.ja.md) | 한국어 | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md)
+[English](README.en.md) | [简体中文](README.md) | [繁體中文](README.zh-TW.md) | [日本語](README.ja.md) | 한국어 | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md)
 
 코딩 도우미에서 쓰는 UI/UX 디자인 스킬입니다. 참고할 디자인과 스타일을 고르면 요구사항에 맞춰 HTML + Tailwind 프로토타입을 만듭니다. 완성된 파일은 브라우저에서 열어 볼 수 있습니다.
 
