@@ -1,4 +1,4 @@
 interface:
   display_name: "Design Styles"
-  short_description: "依据现有 HTML 设计稿，创建或更新界面平铺、样式规范和组件说明"
-  default_prompt: "使用 $design-styles，依据 design/index.html 创建或更新 design/screen.html、docs/样式规范.html 和 docs/组件说明.html。"
+  short_description: "依据现有 HTML 设计稿，创建或更新采用标准前端表达的界面平铺、样式规范和组件说明"
+  default_prompt: "使用 $design-styles，依据 design/index.html 创建或更新 design/screen.html、design-styles/style-spec.html、design-styles/component-spec.html 和 design-styles/annotation-notes.md，统一采用标准前端表达。"

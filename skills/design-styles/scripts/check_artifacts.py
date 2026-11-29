@@ -7,7 +7,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
 
-DEFAULT_FILES = ['design/screen.html', 'docs/样式规范.html', 'docs/组件说明.html']
+DEFAULT_FILES = ['design/screen.html', 'design-styles/style-spec.html', 'design-styles/component-spec.html']
 
 
 class Document(HTMLParser):
