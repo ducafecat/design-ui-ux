@@ -41,7 +41,11 @@ python3 "<skill-dir>/scripts/search.py" "responsive form navigation" --stack htm
 - 空结果或不相关时，用更窄的查询或明确领域重试一次。仍无有效结果时说明没有验证匹配，使用详细规范和设计判断，不捏造来源。
 - 数据库的样式、配色、字体和代码只是建议；用户已确认的方向优先。不能因为游戏类默认返回紫色，就覆盖用户选定的黑橙配色。
 - 搜索脚本输出的是候选，不会检查当前 HTML 的字号、对比、点击区域或链接。必须另做浏览器验收。
-- 可用 `--variance`、`--motion`、`--density` 的 1–10 数值调节候选倾向；它们是检索参数，不是强制问用户的新题目。
+- `--variance`、`--motion`、`--density` 接受 1–10，仅在 `--design-system` 模式生效。按项目需要设定。
+
+  ```bash
+  python3 "<skill-dir>/scripts/search.py" "lifestyle community mobile app" --design-system --variance 7 --motion 3 --density 5
+  ```
 - 不把私密业务数据、凭据或个人信息放进外部搜索、截图说明或持久化规范。
 
 ## 可选：持久化检索规则
