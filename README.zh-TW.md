@@ -27,92 +27,119 @@ npx skills add ducafecat/design-ui-ux
 
 ### 1、尋找設計參考
 
-說明要做什麼、給誰用、需要哪些頁面。如果已有產品需求文件（PRD），可以直接附上路徑：
+說清楚要做什麼、給誰使用，以及需要哪些頁面。如果已有產品需求文件（PRD），可以直接附上路徑。
 
 ```text
-/design-ui-ux 設計一個小紅書風格的行動版介面
+$design-ui-ux 設計一個小紅書 App 的行動版介面
 
 參考
 docs/prd.md
 ```
 
-![自動搜尋設計方向](images/1795618228981.png)
+![搜尋到的設計參考](images/1795618228981.png)
+
+![參考選型預覽](images/1796079323447.png)
 
 ### 2、選擇設計方向
 
-挑一個喜歡的參考。都不適合就請它再找一批：
+開啟 `design/preview.html`
 
-```text
-再換一批
-```
+![選擇設計方向](images/1796079456735.png)
 
-![選擇設計方向](images/1795618428611.png)
+挑一個喜歡的參考。如果都不合適，可以請它再找一批。
 
-### 3、產生設計稿
-
-<img src="images/1795618786169.png" alt="提示" style="zoom: 50%;" />
-
-回覆參考編號，例如：
-
-```text
-B2
-```
-
-再從提供的風格中選一個：
-
-<img src="images/1795619134358.png" alt="設計風格" style="zoom:50%;" />
-
-選第 1 項就回覆：
+提示詞
 
 ```text
 1
 ```
 
-確認風格後，技能會開始製作，設計稿儲存在 `design/index.html`。用瀏覽器開啟即可查看與操作。
+### 3、選擇視覺風格
 
-<img src="images/1795620741606.png" alt="完成的設計稿" />
+![視覺風格](images/1796079615482.png)
 
-### 4、平鋪設計稿
+這裡讓每種風格各做一個首頁，並排比較。
 
-想把幾個頁面放在一起看，可以這樣說：
-
-```text
-將設計稿 design/index.html 平鋪排列，儲存至 design/平铺.html
-```
-
-開啟 `design/平铺.html`，一起查看各個頁面：
-
-![設計稿平鋪排列](images/1795620965224.png)
-
-### 5、比較多個方案
-
-還沒決定風格？可以各做一版首頁再比較：
+提示詞
 
 ```text
-1 2 3 4 各製作一個首頁設計，儲存至 design/compare.html
+1～15 全部各做一個首頁，並排比較
 ```
 
-開啟 `design/compare.html` 比較各個方案：
+![首頁並排比較](images/1796079669170.png)
 
-![四種首頁設計方案](images/1795619938511.png)
+開啟 `design/homepage-comparison.html`
 
-### 6. 產生樣式說明
+![「發現」首頁風格比較](images/1796079761356.png)
 
-輸入：
+選擇你想要的風格。
+
+提示詞
 
 ```text
-/design-styles
+2
 ```
 
-輸出檔案：
+![選擇配色方案](images/1796080505795.png)
+
+提示詞
+
+```text
+5
+```
+
+### 4、產生設計稿
+
+選擇互動動畫。
+
+![選擇互動動畫](images/1796080629993.png)
+
+提示詞
+
+```text
+依照推薦設定直接製作
+```
+
+![直接製作](images/1796080673142.png)
+
+開啟 `design/index.html`
+
+![設計稿](images/1796080739909.png)
+
+### 5、匯出設計說明
+
+提示詞
+
+```text
+$design-styles
+```
+
+輸出檔案
 
 | 檔案 | 說明 |
 | --- | --- |
-| `design/screen.html` | 附標註的平鋪設計稿 |
-| `docs/样式规范.html` | 顏色、字型、圓角、間距、邊框等 |
-| `docs/组件说明.html` | 按鈕、文字、輸入框、表單、卡片等 |
+| `design/screen.html` | 含標註的設計稿總覽 |
+| `design-styles/annotation-notes.md` | 設計標註筆記 |
+| `design-styles/style-spec.html` | 顏色、字型、圓角、間距、邊框等 |
+| `design-styles/component-spec.html` | 按鈕、文字、輸入欄位、表單、卡片等 |
 
-![設計標註](images/1795870487724.png)
+設計稿總覽
+
+開啟 `design/screen.html`
+
+![設計稿總覽](images/1796081243506.png)
+
+樣式說明
+
+開啟 `design-styles/style-spec.html`
+
+![樣式說明](images/1796081277034.png)
+
+元件說明
+
+開啟 `design-styles/component-spec.html`
+
+![元件說明](images/1796081299324.png)
 
 ## 環境需求
 

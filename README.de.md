@@ -27,92 +27,119 @@ npx skills add ducafecat/design-ui-ux
 
 ### 1. Designreferenzen suchen
 
-Beschreibe, was du bauen möchtest, für wen und mit welchen Ansichten. Falls du ein Anforderungsdokument (PRD) hast, gib den Dateipfad an:
+Beschreibe, was du erstellen möchtest, wer es nutzen soll und welche Ansichten du brauchst. Wenn du ein Produktanforderungsdokument (PRD) hast, gib den Pfad dazu an.
 
 ```text
-/design-ui-ux Entwirf eine mobile Oberfläche im Stil von Xiaohongshu.
+$design-ui-ux Entwirf eine mobile Oberfläche für die Xiaohongshu-App
 
-Referenz:
+Referenz
 docs/prd.md
 ```
 
-![Suche nach Designreferenzen](images/1795618228981.png)
+![Ergebnisse der Referenzsuche](images/1795618228981.png)
+
+![Vorschau der Referenzauswahl](images/1796079323447.png)
 
 ### 2. Designrichtung auswählen
 
-Such dir eine passende Referenz aus. Ist nichts dabei, lass dir weitere zeigen:
+Öffne `design/preview.html`
 
-```text
-Zeige mir eine weitere Auswahl an Referenzen.
-```
+![Auswahl der Designrichtung](images/1796079456735.png)
 
-![Auswahl der Designrichtung](images/1795618428611.png)
+Wähle eine passende Referenz. Falls dir keine zusagt, bitte um weitere Vorschläge.
 
-### 3. Prototyp erstellen
-
-Antworte mit der Kennung deiner Referenz, zum Beispiel:
-
-![Referenzauswahl](images/1795618786169.png)
-
-```text
-B2
-```
-
-Wähle anschließend einen Stil:
-
-![Stilauswahl](images/1795619134358.png)
-
-Für die erste Option antworte mit:
+Prompt
 
 ```text
 1
 ```
 
-Nach der Bestätigung wird der Prototyp in `design/index.html` gespeichert. Öffne die Datei zur Vorschau im Browser.
+### 3. Visuellen Stil auswählen
 
-![Fertiger Prototyp](images/1795620741606.png)
+![Visuelle Stile](images/1796079615482.png)
 
-### 4. Ansichten nebeneinander anzeigen
+Für dieses Beispiel habe ich pro Stil eine Startseite erstellen lassen, um die Entwürfe nebeneinander zu vergleichen.
 
-Lass dir alle Ansichten auf einer Seite zusammenstellen:
-
-```text
-Ordne die Ansichten aus design/index.html nebeneinander an und speichere sie in design/平铺.html.
-```
-
-Ergebnisdatei: `design/平铺.html`
-
-![Ansichten nebeneinander](images/1795620965224.png)
-
-### 5. Mehrere Entwürfe vergleichen
-
-Noch unsicher? Lass für jeden Stil eine Startseite erstellen:
+Prompt
 
 ```text
-Erstelle je eine Startseite für die Optionen 1, 2, 3 und 4 und speichere sie in design/compare.html.
+Erstelle für jede der Optionen 1 bis 15 eine Startseite und zeige sie nebeneinander
 ```
 
-Ergebnisdatei: `design/compare.html`
+![Startseiten im direkten Vergleich](images/1796079669170.png)
 
-![Vier Designvarianten](images/1795619938511.png)
+Öffne `design/homepage-comparison.html`
 
-### 6. Stildokumentation erstellen
+![Stilvergleich für die Startseite „Entdecken“](images/1796079761356.png)
 
-Gib Folgendes ein:
+Wähle den gewünschten Stil aus.
+
+Prompt
 
 ```text
-/design-styles
+2
 ```
 
-Ausgabedateien:
+![Farbpalette auswählen](images/1796080505795.png)
 
-| Datei | Inhalt |
+Prompt
+
+```text
+5
+```
+
+### 4. Prototyp erstellen
+
+Wähle die Animationen für die Interaktionen aus.
+
+![Auswahl der Interaktionsanimationen](images/1796080629993.png)
+
+Prompt
+
+```text
+Setze den Entwurf direkt mit den empfohlenen Einstellungen um
+```
+
+![Prototyp erstellen](images/1796080673142.png)
+
+Öffne `design/index.html`
+
+![Prototyp](images/1796080739909.png)
+
+### 5. Designdokumentation exportieren
+
+Prompt
+
+```text
+$design-styles
+```
+
+Ausgabedateien
+
+| Datei | Beschreibung |
 | --- | --- |
-| `design/screen.html` | Alle Ansichten nebeneinander mit Anmerkungen |
-| `docs/样式规范.html` | Farben, Typografie, Eckenradien, Abstände und Rahmen |
-| `docs/组件说明.html` | Buttons, Text, Eingabefelder, Formulare und Karten |
+| `design/screen.html` | Übersicht aller Ansichten mit Anmerkungen |
+| `design-styles/annotation-notes.md` | Gesammelte Anmerkungen zum Entwurf |
+| `design-styles/style-spec.html` | Farben, Schriftarten, Eckenradien, Abstände und Rahmen |
+| `design-styles/component-spec.html` | Schaltflächen, Texte, Eingabefelder, Formulare und Karten |
 
-![Entwurf mit Anmerkungen](images/1795870487724.png)
+Übersicht der Ansichten
+
+Öffne `design/screen.html`
+
+![Übersicht der Ansichten](images/1796081243506.png)
+
+Stilrichtlinien
+
+Öffne `design-styles/style-spec.html`
+
+![Stilrichtlinien](images/1796081277034.png)
+
+Komponentendokumentation
+
+Öffne `design-styles/component-spec.html`
+
+![Komponentendokumentation](images/1796081299324.png)
 
 ## Voraussetzungen
 

@@ -30,7 +30,7 @@ npx skills add ducafecat/design-ui-ux
 说清楚要做什么、给谁用、需要哪些页面。如果已有产品需求文档（PRD），可以直接附上路径：
 
 ```text
-/design-ui-ux 设计一个小红书风格的移动端界面
+$design-ui-ux 设计一个 小红书APP 移动端界面
 
 参考
 docs/prd.md
@@ -38,81 +38,108 @@ docs/prd.md
 
 ![搜索到的设计参考](images/1795618228981.png)
 
+![参考选型预览](images/1796079323447.png)
+
 ### 2、选择设计方向
+
+打开 design/preview.html
+
+![选择设计方向](images/1796079456735.png)
 
 挑一个喜欢的参考。都不合适就让它再找一批：
 
-```text
-再换一批
-```
-
-![选择设计方向](images/1795618428611.png)
-
-### 3、生成设计稿
-
-<img src="images/1795618786169.png" alt="提示" style="zoom: 50%;" />
-
-回复参考编号，比如：
-
-```text
-B2
-```
-
-再从给出的风格中选一个：
-
-<img src="images/1795619134358.png" alt="设计感觉" style="zoom:50%;" />
-
-选第 1 项就回复：
+提示词
 
 ```text
 1
 ```
 
-确认风格后，技能会开始制作，设计稿保存在 `design/index.html`。用浏览器打开即可查看和操作。
+### 3、视觉风格
 
-<img src="images/1795620741606.png" alt="完成的设计稿"  />
+![视觉风格](images/1796079615482.png)
 
-### 4、平铺设计稿
-
-想把几个页面放在一起看，可以这样说：
-
-```text
-将设计稿 design/index.html，平铺保存到 design/平铺.html
-```
-
-打开 `design/平铺.html`，就能一起查看各个页面：
-
-![设计稿平铺](images/1795620965224.png)
-
-### 5、对比多个方案
-
-拿不准风格，就各做一版首页再比较：
-
-```text
-1 2 3 4 各出一个首页设计，保存到 design/compare.html
-```
-
-打开 `design/compare.html` 比较各个方案：
-
-![四种首页设计方案](images/1795619938511.png)
-
-### 6、生成样式说明
+我这里让全部设计一个首页，横向选择。
 
 提示词
 
 ```
-/design-styles
+1~15 全部做个首页横向比较
+```
+
+![首页横向比较](images/1796079669170.png)
+
+打开 design/homepage-comparison.html
+
+![发现首页风格对比](images/1796079761356.png)
+
+选择你要的风格
+
+提示词
+
+```
+2
+```
+
+![采用哪套配色](images/1796080505795.png)
+
+提示词
+
+```
+5
+```
+
+### 4、生成设计稿
+
+选择交互动效
+
+![选择交互动效](images/1796080629993.png)
+
+提示词
+
+```
+按推荐直接制作
+```
+
+![直接制作](images/1796080673142.png)
+
+打开 design/index.html
+
+![设计稿](images/1796080739909.png)
+
+### 5、导出设计说明
+
+提示词
+
+```
+$design-styles
 ```
 
 输出文件
 
-| 文件               | 说明                               |
-| ------------------ | ---------------------------------- |
-| design/screen.html | 带标注的平铺设计                   |
-| docs/样式规范.html | 颜色、字体、圆角、边距、边框等等   |
-| docs/组件说明.html | 按钮、文字、输入框、表单、卡片等等 |
+| 文件                              | 说明                               |
+| --------------------------------- | ---------------------------------- |
+| design/screen.html                | 带标注的平铺设计                   |
+| design-styles/annotation-notes.md | 标注整理                           |
+| design-styles/style-spec.html     | 颜色、字体、圆角、边距、边框等等   |
+| design-styles/component-spec.html | 按钮、文字、输入框、表单、卡片等等 |
 
-![设计标注](images/1795870487724.png)
+平铺设计稿
+
+打开 design/screen.html
+
+![平铺设计稿](images/1796081243506.png)
+
+样式说明
+
+打开 design-styles/style-spec.html
+
+![样式说明](images/1796081277034.png)
+
+组件说明
+
+打开 design-styles/component-spec.html
+
+![组件说明](images/1796081299324.png)
 
 ## 环境要求
 

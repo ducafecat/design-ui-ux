@@ -27,92 +27,119 @@ npx skills add ducafecat/design-ui-ux
 
 ### 1. Rechercher des références visuelles
 
-Décrivez le produit, son public et les écrans à prévoir. Si vous avez un document de spécifications (PRD), indiquez son chemin :
+Décrivez ce que vous voulez créer, à qui le produit s’adresse et quels écrans sont nécessaires. Si vous avez un document d’exigences produit (PRD), indiquez son chemin.
 
 ```text
-/design-ui-ux Crée une interface mobile dans le style de Xiaohongshu.
+$design-ui-ux Conçois une interface mobile pour l’application Xiaohongshu
 
-Référence :
+Référence
 docs/prd.md
 ```
 
-![Recherche de références visuelles](images/1795618228981.png)
+![Résultats de la recherche de références](images/1795618228981.png)
+
+![Aperçu des références](images/1796079323447.png)
 
 ### 2. Choisir une direction visuelle
 
-Choisissez une référence. Si aucune ne vous plaît, demandez une autre sélection :
+Ouvrez `design/preview.html`
 
-```text
-Montre-moi une autre sélection de références.
-```
+![Choix de la direction visuelle](images/1796079456735.png)
 
-![Choix de la direction visuelle](images/1795618428611.png)
+Choisissez une référence qui vous plaît. Si aucune ne convient, demandez une nouvelle série de propositions.
 
-### 3. Créer le prototype
-
-Répondez avec le numéro de la référence, par exemple :
-
-![Sélection de la référence](images/1795618786169.png)
-
-```text
-B2
-```
-
-Choisissez ensuite un style :
-
-![Choix du style](images/1795619134358.png)
-
-Pour choisir la première option, répondez :
+Consigne
 
 ```text
 1
 ```
 
-Après confirmation, le prototype est enregistré dans `design/index.html`. Ouvrez-le dans votre navigateur pour le prévisualiser.
+### 3. Choisir un style visuel
 
-![Prototype terminé](images/1795620741606.png)
+![Styles visuels](images/1796079615482.png)
 
-### 4. Afficher les écrans côte à côte
+Dans cet exemple, j’ai demandé un écran d’accueil pour chaque style afin de les comparer côte à côte.
 
-Demandez une page regroupant tous les écrans :
-
-```text
-Dispose les vues de design/index.html côte à côte et enregistre-les dans design/平铺.html.
-```
-
-Fichier créé : `design/平铺.html`
-
-![Écrans côte à côte](images/1795620965224.png)
-
-### 5. Comparer plusieurs propositions
-
-Vous hésitez encore ? Demandez une page d’accueil pour chaque style :
+Consigne
 
 ```text
-Crée une page d’accueil pour chacune des options 1, 2, 3 et 4, puis enregistre-les dans design/compare.html.
+Crée un écran d’accueil pour chacune des options de 1 à 15 et affiche-les côte à côte
 ```
 
-Fichier créé : `design/compare.html`
+![Comparaison des écrans d’accueil](images/1796079669170.png)
 
-![Quatre propositions de design](images/1795619938511.png)
+Ouvrez `design/homepage-comparison.html`
 
-### 6. Générer la documentation des styles
+![Comparaison des styles de l’écran d’accueil Découvrir](images/1796079761356.png)
 
-Saisissez :
+Choisissez le style voulu.
+
+Consigne
 
 ```text
-/design-styles
+2
 ```
 
-Fichiers générés :
+![Choix de la palette de couleurs](images/1796080505795.png)
 
-| Fichier | Contenu |
+Consigne
+
+```text
+5
+```
+
+### 4. Créer le prototype
+
+Choisissez les animations d’interaction.
+
+![Options d’animation des interactions](images/1796080629993.png)
+
+Consigne
+
+```text
+Crée directement le prototype avec les réglages recommandés
+```
+
+![Création du prototype](images/1796080673142.png)
+
+Ouvrez `design/index.html`
+
+![Prototype](images/1796080739909.png)
+
+### 5. Exporter la documentation de conception
+
+Consigne
+
+```text
+$design-styles
+```
+
+Fichiers générés
+
+| Fichier | Description |
 | --- | --- |
-| `design/screen.html` | Tous les écrans réunis, avec des annotations |
-| `docs/样式规范.html` | Couleurs, typographie, rayons des coins, espacements et bordures |
-| `docs/组件说明.html` | Boutons, texte, champs de saisie, formulaires et cartes |
+| `design/screen.html` | Vue d’ensemble des écrans avec annotations |
+| `design-styles/annotation-notes.md` | Notes d’annotation de la maquette |
+| `design-styles/style-spec.html` | Couleurs, polices, rayons d’arrondi, espacements et bordures |
+| `design-styles/component-spec.html` | Boutons, textes, champs de saisie, formulaires et cartes |
 
-![Maquette annotée](images/1795870487724.png)
+Vue d’ensemble des écrans
+
+Ouvrez `design/screen.html`
+
+![Vue d’ensemble des écrans](images/1796081243506.png)
+
+Guide de styles
+
+Ouvrez `design-styles/style-spec.html`
+
+![Guide de styles](images/1796081277034.png)
+
+Documentation des composants
+
+Ouvrez `design-styles/component-spec.html`
+
+![Documentation des composants](images/1796081299324.png)
 
 ## Prérequis
 

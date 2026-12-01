@@ -27,92 +27,119 @@ npx skills add ducafecat/design-ui-ux
 
 ### 1. Find design references
 
-Describe what you’re building, who will use it, and which screens you need. If you have a product requirements document (PRD), include its path:
+Describe what you want to build, who will use it, and which screens you need. If you have a product requirements document (PRD), include its path.
 
 ```text
-/design-ui-ux Design a Xiaohongshu-style mobile UI
+$design-ui-ux Design a mobile UI for the Xiaohongshu app
 
-Reference:
+Reference
 docs/prd.md
 ```
 
-![Automatically search for design directions](images/1795618228981.png)
+![Design reference search results](images/1795618228981.png)
+
+![Reference selection preview](images/1796079323447.png)
 
 ### 2. Choose a design direction
 
-Choose a reference you like. If nothing fits, ask for another set:
+Open `design/preview.html`
 
-```text
-Show me another batch
-```
+![Choose a design direction](images/1796079456735.png)
 
-![Choose a design direction](images/1795618428611.png)
+Pick a reference you like. If none fit, ask for another set.
 
-### 3. Create the prototype
-
-<img src="images/1795618786169.png" alt="Reference selection prompt" style="zoom: 50%;" />
-
-Reply with the reference ID, such as:
-
-```text
-B2
-```
-
-Then choose a style:
-
-<img src="images/1795619134358.png" alt="Look and feel" style="zoom:50%;" />
-
-To choose the first option, reply:
+Prompt
 
 ```text
 1
 ```
 
-Once you confirm the style, the skill builds the prototype in `design/index.html`. Open the file in your browser to try it.
+### 3. Choose a visual style
 
-<img src="images/1795620741606.png" alt="Completed design" />
+![Visual styles](images/1796079615482.png)
 
-### 4. View the pages side by side
+In this example, I asked for a homepage in every style to compare them side by side.
 
-Ask for a page that shows all screens together:
-
-```text
-Arrange the views from design/index.html side by side and save them to design/平铺.html
-```
-
-Open `design/平铺.html` to see the screens together:
-
-![Design views laid out side by side](images/1795620965224.png)
-
-### 5. Compare designs
-
-Still deciding? Ask for a homepage in each style:
+Prompt
 
 ```text
-Create one homepage design for each of options 1, 2, 3, and 4, and save them to design/compare.html
+Create a homepage for each option from 1 to 15 and show them side by side
 ```
 
-Open `design/compare.html` to compare the options:
+![Side-by-side homepage comparison](images/1796079669170.png)
 
-![Four homepage design variations](images/1795619938511.png)
+Open `design/homepage-comparison.html`
 
-### 6. Generate style documentation
+![Discover homepage style comparison](images/1796079761356.png)
 
-Run:
+Choose the style you want.
+
+Prompt
 
 ```text
-/design-styles
+2
 ```
 
-Output files:
+![Choose a color palette](images/1796080505795.png)
 
-| File | Contents |
+Prompt
+
+```text
+5
+```
+
+### 4. Create the prototype
+
+Choose the interaction animations.
+
+![Interaction animation options](images/1796080629993.png)
+
+Prompt
+
+```text
+Build it now with the recommended settings
+```
+
+![Build the prototype](images/1796080673142.png)
+
+Open `design/index.html`
+
+![Prototype](images/1796080739909.png)
+
+### 5. Export design documentation
+
+Prompt
+
+```text
+$design-styles
+```
+
+Output files
+
+| File | Description |
 | --- | --- |
-| `design/screen.html` | All screens arranged together, with annotations |
-| `docs/样式规范.html` | Colors, typography, corner radii, spacing, and borders |
-| `docs/组件说明.html` | Buttons, text, inputs, forms, and cards |
+| `design/screen.html` | Annotated overview of all screens |
+| `design-styles/annotation-notes.md` | Design annotation notes |
+| `design-styles/style-spec.html` | Colors, fonts, corner radii, spacing, and borders |
+| `design-styles/component-spec.html` | Buttons, text, inputs, forms, and cards |
 
-![Annotated design](images/1795870487724.png)
+Screen overview
+
+Open `design/screen.html`
+
+![Screen overview](images/1796081243506.png)
+
+Style guide
+
+Open `design-styles/style-spec.html`
+
+![Style guide](images/1796081277034.png)
+
+Component documentation
+
+Open `design-styles/component-spec.html`
+
+![Component documentation](images/1796081299324.png)
 
 ## Requirements
 
